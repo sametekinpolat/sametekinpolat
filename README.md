@@ -59,7 +59,6 @@ I'm a computer engineering student who enjoys building clean, solid applications
   <br><br>
 
   <!-- GitHub Stats & Streak -->
-  <img src="https://github-readme-stats.vercel.app/api?username=sametekinpolat&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&line_height=21&theme=transparent" alt="Samet's GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sametekinpolat&hide_border=true&theme=transparent" alt="Samet's Streak" />
 </div>
 <br><br>
