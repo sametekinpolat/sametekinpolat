@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Hey, I'm Samet! ⚡</h1>
-  <p><i>Crafting code, expanding my full-stack skills, and currently interning at <a href="https://alarge.com.tr">Alarge</a>.</i></p>
   
   <a href="https://sametekinpolat.com">🌐 sametekinpolat.com</a>
   <br><br>
