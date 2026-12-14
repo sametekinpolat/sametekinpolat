@@ -13,8 +13,7 @@
 I'm a computer engineering student who enjoys building clean, solid applications across the stack. Right now, I'm diving deep into modern frontend frameworks, but my day-to-day work keeps me exploring different areas of tech and learning how things work under the hood.
 
 - **Focusing on:** Mastering highly interactive UI development with **Vue** and **React**.
-- **Day-to-day:** Interning at Alarge. Alongside full-stack web development, I help out with some cool R&D and quietly contribute.
-- **Always:** Looking for new ways to optimize my workflow and write more readable code.
+- - **Always:** Looking for new ways to optimize my workflow and write more readable code.
 
 <br>
 
